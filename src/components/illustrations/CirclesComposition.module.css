@@ -1,0 +1,44 @@
+.frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 7 / 6;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: var(--radius-visual);
+  box-shadow:
+    var(--shadow-visual),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.circle {
+  position: absolute;
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: drop-shadow(0 22px 34px rgba(46, 37, 23, 0.22));
+}
+
+.olive {
+  top: 14.7%;
+  left: 26.4%;
+  z-index: 1;
+  width: 41.4%;
+  background: #5f5232;
+}
+
+.orange {
+  top: 27.9%;
+  left: 52.1%;
+  z-index: 2;
+  width: 40%;
+  background: var(--color-orange);
+}
+
+.dark {
+  top: 52.9%;
+  left: 35.7%;
+  z-index: 3;
+  width: 25.8%;
+  background: #2e2517;
+}
